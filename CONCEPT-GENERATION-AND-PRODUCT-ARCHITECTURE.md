@@ -1,4 +1,4 @@
-# Establishing Functions
+# 1.1 Establishing Functions
 
    |Table1: List of all identified functions|
    |----------------------------------------|
@@ -20,3 +20,25 @@
    |5| Alert after completion | Stop after completion|
    | |   | Indicate after Completion |
    | | | Switch off the bot |
+
+
+# 1.2 FUNCTION TREE
+
+
+
+
+
+
+# 1.3 ESTABLISHING MEANS-MORPHOLOGICAL CHART
+
+
+
+
+
+
+# 1.4 GENERATING CONCEPTS
+
+CONCEPT 1 ( PADMASHREE )
+
+
+CONCEPT 2 ( PRAJWAL )
