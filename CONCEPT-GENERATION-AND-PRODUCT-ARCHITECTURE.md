@@ -40,6 +40,7 @@
 
 ## CONCEPT 1 ( PADMASHREE ) LEADER
 
+![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/ce9711b5-7f8e-46af-ab7f-266946256acb.jpg)
 
 ## CONCEPT 2 ( PRAJWAL )
 
