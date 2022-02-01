@@ -35,7 +35,7 @@
 |-----|-----------|----------|----------|----------|----------|
 | 1 | Request for input| Led light ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/0418d5bb-f6d7-4b4a-b43f-d5c0cbda32cd.jpg) | Lcd light ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/975ef397-21e6-4758-a325-5bdf4cdfa8be.jpg)
 | 2 | Hold the paper | Thumbstacks ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/1e7aa88f-367d-43be-89d7-e33c9ab688ad.jpg) | Paper Clips ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/ebade39b-27b4-4043-8121-1b50fcedf97d.jpg)
-| 3 | mechanism to draw |
+| 3 | mechanism to draw | Edge clamp![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/327483e6-2a53-4bfb-97ea-dd0fad114bec.jpg)
 | 4 | Drawing the pattern | Crayons ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/26a23704-eece-4d05-9b70-b38ab789a357.jpg)
 | 5 | Motion of the bot |
 | 6 | After the completion |
