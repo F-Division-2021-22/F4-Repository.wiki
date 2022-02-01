@@ -12,4 +12,23 @@
 | - Score |
 | Total |
 
-# FINAL SELECTED CONCEPT |
+# FINAL SELECTED CONCEPT 
+
+
+![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/f96c95e3-fe3b-484f-90ef-0a95d6b65eb6.jpg)
+
+#JUSTIFICATION FOR SELECTED DESIGN
+
+| SL.NO | OBJECTIVES | SCORE GIVEN | JUSTIFICATION |
+|-------|------------|-------------|---------------|
+| 1 | Safety |
+| 2 | Cost |
+| 3 | Easy to use |
+| 4 | Maintenance |
+| 5 | Installation |
+| 6 | Space |
+| 7 | aesthetic |
+
+# PRODUCT ARCHITECTURE 
+
+## FUNCTION CLUSTERING   
