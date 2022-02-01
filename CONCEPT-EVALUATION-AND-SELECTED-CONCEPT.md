@@ -8,16 +8,16 @@
 | Use of standard parts| 6 | + | + | Datum | + | +|
 | Cost | 8 | - | - | datum | + | + |
 | |
-| + Score | 27 | 28 | 0 | 46 | 27 |
-| - Score | 13 | 12 | 0 | 0 | 9 |
-| Total | 14 | 16 | 0 | 46 | 18 |
+| + Score | | 27 | 28 | 0 | 46 | 27 |
+| - Score | | 13 | 12 | 0 | 0 | 9 |
+| Total | | 14 | 16 | 0 | 46 | 18 |
 
 # FINAL SELECTED CONCEPT 
 
 
 ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/f96c95e3-fe3b-484f-90ef-0a95d6b65eb6.jpg)
 
-#JUSTIFICATION FOR SELECTED DESIGN
+# JUSTIFICATION FOR SELECTED DESIGN
 
 | SL.NO | OBJECTIVES | SCORE GIVEN | JUSTIFICATION |
 |-------|------------|-------------|---------------|
