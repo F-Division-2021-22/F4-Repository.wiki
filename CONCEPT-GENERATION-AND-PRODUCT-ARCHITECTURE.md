@@ -31,8 +31,14 @@
 
 # 1.3 ESTABLISHING MEANS-MORPHOLOGICAL CHART
 
-
-
+|SR.NO| FUNCTIONS | 1ST MEAN | 2ND MEAN | 3RD MEAN | 4TH MEAN |
+|-----|-----------|----------|----------|----------|----------|
+| 1 | Request for input|
+| 2 | Hold the input | 
+| 3 | mechanism to draw |
+| 4 | Drawing the pattern |
+| 5 | Motion of the bot |
+| 6 | After the completion |
 
 
 
