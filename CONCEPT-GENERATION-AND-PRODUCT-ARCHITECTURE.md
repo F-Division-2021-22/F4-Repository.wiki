@@ -25,8 +25,8 @@
 # 1.2 FUNCTION TREE
 
 
-https://github.com/F-Division-2021-22/F4-Repository/blob/main/34081dc7-d216-4da1-985e-616d536df4ab.jpg
 
+![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/34081dc7-d216-4da1-985e-616d536df4ab.jpg)
 
 
 # 1.3 ESTABLISHING MEANS-MORPHOLOGICAL CHART
