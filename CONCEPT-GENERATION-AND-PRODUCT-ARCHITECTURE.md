@@ -34,7 +34,7 @@
 |SR.NO| FUNCTIONS | 1ST MEAN | 2ND MEAN | 3RD MEAN | 4TH MEAN |
 |-----|-----------|----------|----------|----------|----------|
 | 1 | Request for input| Led light ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/0418d5bb-f6d7-4b4a-b43f-d5c0cbda32cd.jpg) | Lcd light ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/975ef397-21e6-4758-a325-5bdf4cdfa8be.jpg)
-| 2 | Hold the paper | Thumbstacks ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/1e7aa88f-367d-43be-89d7-e33c9ab688ad.jpg)
+| 2 | Hold the paper | Thumbstacks ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/1e7aa88f-367d-43be-89d7-e33c9ab688ad.jpg) | Paper Clips ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/ebade39b-27b4-4043-8121-1b50fcedf97d.jpg)
 | 3 | mechanism to draw |
 | 4 | Drawing the pattern |
 | 5 | Motion of the bot |
