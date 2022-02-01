@@ -36,7 +36,7 @@
 | 1 | Request for input| Led light ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/0418d5bb-f6d7-4b4a-b43f-d5c0cbda32cd.jpg) | Lcd light ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/975ef397-21e6-4758-a325-5bdf4cdfa8be.jpg)
 | 2 | Hold the paper | Thumbstacks ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/1e7aa88f-367d-43be-89d7-e33c9ab688ad.jpg) | Paper Clips ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/ebade39b-27b4-4043-8121-1b50fcedf97d.jpg)
 | 3 | mechanism to draw | Edge clamp![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/327483e6-2a53-4bfb-97ea-dd0fad114bec.jpg) | Mechanical Arm holder ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/60a357ba-4bfb-4513-ac8b-641090cda05b.jpg) | Robotic Arm ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/7182144a-8d16-4eed-83b9-c9c6d523dd0c.jpg) 
-| 4 | Drawing the pattern | Crayons ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/26a23704-eece-4d05-9b70-b38ab789a357.jpg) | Pens ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/814ce039-afae-446f-9354-1ba1e1f2e0c0.jpg)
+| 4 | Drawing the pattern | Crayons ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/26a23704-eece-4d05-9b70-b38ab789a357.jpg) | Pens ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/814ce039-afae-446f-9354-1ba1e1f2e0c0.jpg) | Pencils ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/aec2bea9-c7f0-42de-8871-ee158f39639b.jpg)
 | 5 | Motion of the bot |
 | 6 | After the completion |
 
