@@ -62,8 +62,8 @@
 
 ## CONCEPT 4 ( RAVI )
 
-![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/b1f44fe5-46ef-4ccd-a6d5-7d0bfa941380.jpg)
 
+![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/f96c95e3-fe3b-484f-90ef-0a95d6b65eb6.jpg)
 
 
 ## CONCEPT 5 ( PRUTHVI )
