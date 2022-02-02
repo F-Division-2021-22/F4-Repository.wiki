@@ -15,7 +15,7 @@
  
 ## IDENTIY CONSTRAINTS
  
-  1. The bot size and weight should be within 3 cubic meter and 2KG respecively .
+  1. The bot size and weight should be within 3 cubic meter and 1 KG respecively .
   2. The bot should draw two patterns per minute
   3. The bot should use in multiple colors
   4. The bot budget should be within 4000RS.
