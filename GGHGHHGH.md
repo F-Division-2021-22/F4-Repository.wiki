@@ -1,3 +1,0 @@
-|SL.NO | NAME | NUMBER | PHOTO |
-|------|------|--------|-------|
-| 01  | SHAKIR | 7667766 | ![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1531804055935-76f44d7c3621%3Fixlib%3Drb-1.2.1%26ixid%3DMnwxMjA3fDB8MHxzZWFyY2h8Mnx8cGhvdG98ZW58MHx8MHx8%26w%3D1000%26q%3D80&imgrefurl=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2Fphoto&tbnid=X5yhXCHDLAHyAM&vet=12ahUKEwipv63l4OD1AhWSR3wKHf5oCQkQMygFegUIARDaAQ..i&docid=AgAT_yR1X6xrJM&w=1000&h=1498&itg=1&q=photo&ved=2ahUKEwipv63l4OD1AhWSR3wKHf5oCQkQMygFegUIARDaAQ)
