@@ -31,7 +31,7 @@
 
 ## FUNCTION CLUSTERING   
 
-![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/ecb2d7f3-dc13-4cf7-b805-47aaa049cfb0.jpg)
+
 
 ## Sub systems identified
 
