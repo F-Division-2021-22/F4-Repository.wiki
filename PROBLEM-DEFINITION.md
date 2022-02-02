@@ -40,4 +40,4 @@
 
 # PROBLEM DEFINITION 
 
- To design a semi-automatic pattern drawing bot, which is able to draw multiple patterns on sticky paper, it should be light weight ,portable and user friendly as it compact in dimensions . Cost of the machine should not exceed 4000 Rs. It should be about 3 cubic meter and within 1Kg of weight. And it should be weightless . The machine should hold paper and should be able to draw TWO pattern per minute and should indicate the user after the pattern has been drawn.
+ To design a semi-automatic pattern drawing bot, which is able to draw multiple patterns on sticky paper, it should be light weight ,portable and user friendly as it compact in dimensions . Cost of the machine should not exceed 4000 Rs. It should be about 3 cubic meter and within 1Kg of weight.The machine should hold paper and should be able to draw TWO pattern per minute and should indicate the user after the pattern has been drawn.
