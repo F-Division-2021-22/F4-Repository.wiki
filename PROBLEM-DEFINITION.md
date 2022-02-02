@@ -24,7 +24,7 @@
 
 ## PROBLEM DEFNITION 2:
 
-  The weight of the bot should be within 2KG with size of 3 cubic meter , which can draw multiple patterns in Multiple colors and its budget should be within 4000 RS. 
+  The weight of the bot should be within 1KG with size of 3 cubic meter , which can draw multiple patterns in Multiple colors and its budget should be within 4000 RS. 
 
 ## ESTABLISHING FUNCTIONS
 
