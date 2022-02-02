@@ -13,7 +13,7 @@
 | Total | | 14 | 16 | 0 | 46 | 18 |
 
 # FINAL SELECTED CONCEPT 
-
+![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/f96c95e3-fe3b-484f-90ef-0a95d6b65eb6.jpg)
 
 
 # JUSTIFICATION FOR SELECTED DESIGN
@@ -21,7 +21,6 @@
 | SL.NO | OBJECTIVES | SCORE GIVEN | JUSTIFICATION |
 |-------|------------|-------------|---------------|
 | 1 | Safety | 18 | Controlled movement and ensures safety than datum |
-![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/f96c95e3-fe3b-484f-90ef-0a95d6b65eb6.jpg)
 | 2 | Cost | 8 | its a cost efficient one |
 | 3 | Easy to use | 4 | and actually its more comfortable to use |
 | 4 | Maintenance | 5 | Maintenance of whole machine is easy as it has simple construction |
