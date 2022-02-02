@@ -44,28 +44,28 @@
 
 # 1.4 GENERATING CONCEPTS
 
-## CONCEPT 1 ( PADMASHREE ) LEADER
+## CONCEPT 1 
 
 ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/ce9711b5-7f8e-46af-ab7f-266946256acb.jpg)
 
-## CONCEPT 2 ( PRAJWAL )
+## CONCEPT 2
 
 ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/4c0fa06b-449d-4ac5-a7d4-3c75d3e11cd4.jpg)
 
 
 
-## CONCEPT 3 ( SHAKIR )
+## CONCEPT 3
 
 ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/3d700e2c-758e-44e1-ae27-84ff69669ed6.jpg)
 
 
 
-## CONCEPT 4 ( RAVI )
+## CONCEPT 4 
 
 
 ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/f96c95e3-fe3b-484f-90ef-0a95d6b65eb6.jpg)
 
 
-## CONCEPT 5 ( PRUTHVI )
+## CONCEPT 5
 
 ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/58593c48-6936-4def-825f-e8524f2f249b.jpg)
