@@ -16,7 +16,7 @@ In an art and craft supply store , there is need for a machine which can draw mu
 |07| It should contain single color or multiple colors ? | Multiple colors |  Constraints |
 |08| How much machine can cost ? | Try to make it within Rs.4000| Constraints |
 |09| How much patterns you want for a minute ? | Two pattern for one minute| Constraints |
-|10| It should indicate the user after the pattern has drawn ? | Yes Please | Function |
+|10| It should indicate the user after the pattern has drawn ? |  Yes | Function |
 |11| What should be the dimensions of the bot ? | compact as possible | objective |
 |12| On what kind of surface supposes it to draw?| sticky paper | objective |
 
