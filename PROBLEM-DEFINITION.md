@@ -15,7 +15,7 @@
  
 ## IDENTIY CONSTRAINTS
  
-  1. The bot size and weight should be within 5 cubic inch and 1 KG respecively .
+  1. The bot size and weight should be within 5 cubic inch and 1.5KG respecively .
   2. The bot should draw two patterns per minute
   3. The bot should use in multiple colors
   4. The bot budget should be within 4000RS.
@@ -24,7 +24,7 @@
 
 ## PROBLEM DEFNITION 2:
 
-  The weight of the bot should be within 1KG with size of 5 cubic inch , which can draw multiple patterns in Multiple colors and its budget should be within 4000 RS. 
+  The weight of the bot should be within 1.5KG with size of 5 cubic inch , which can draw multiple patterns in Multiple colors and its budget should be within 4000 RS. 
 
 ## ESTABLISHING FUNCTIONS
 
@@ -40,4 +40,4 @@
 
 # PROBLEM DEFINITION 
 
- To design a semi-automatic pattern drawing bot, which is able to draw multiple patterns on sticky paper, it should be light weight ,portable and user friendly as it compact in dimensions . Cost of the machine should not exceed 4000 Rs. It should be about 5 cubic inch and within 1Kg of weight.The machine should hold paper and should indicate the user after the pattern has been drawn.
+ To design a semi-automatic pattern drawing bot, which is able to draw multiple patterns on sticky paper, it should be light weight ,portable and user friendly as it compact in dimensions . Cost of the machine should not exceed 4000 Rs. It should be about 5 cubic inch and within 1.5Kg of weight.The machine should hold paper and should indicate the user after the pattern has been drawn.
