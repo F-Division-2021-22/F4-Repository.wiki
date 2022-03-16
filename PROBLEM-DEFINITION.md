@@ -5,7 +5,7 @@
   1. The Bot should be Semi-automatic.
   2. The Bot should be user friendly.
   3. The Bot should be portable.
-  4. The Bot dimensions should be compact as possible.
+  4. The Bot dimensions should be comPact as possible.
   5. The Bot should draw on sticky paper .
   
 ## PROBLEM DEFNITION 1:
