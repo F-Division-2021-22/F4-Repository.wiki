@@ -1,4 +1,4 @@
-# 1.1 Establishing Functions
+# 1.1 Establishing functions
 
    |Table1: List of all identified functions|
    |----------------------------------------|
