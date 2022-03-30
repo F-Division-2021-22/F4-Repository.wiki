@@ -25,7 +25,6 @@
 | 3 | Easy to use | 4 | and actually its more comfortable to use |
 | 4 | Maintenance | 5 | Maintenance of whole machine is easy as it has simple construction |
 | 5 | Area of occupancy | 8 | it can occupy whole paper |
-| 6 | Portability | 10 | It is portable |
 
 # PRODUCT ARCHITECTURE 
 
