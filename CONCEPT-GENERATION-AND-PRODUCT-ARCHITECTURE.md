@@ -17,9 +17,7 @@
    |4| Drawing the pattern | Analyze the input |
    | |  | Move accordingly |
    | | | Stop when instructed and resume |
-   |5| Alert after completion | Stop after completion|
-   | |   | Indicate after Completion |
-   | | | Switch off the bot |
+
 
 
 # 1.2 FUNCTION TREE
