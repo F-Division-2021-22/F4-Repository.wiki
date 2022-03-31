@@ -61,6 +61,3 @@
 ![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/f96c95e3-fe3b-484f-90ef-0a95d6b65eb6.jpg)
 
 
-## CONCEPT 5
-
-![](https://github.com/F-Division-2021-22/F4-Repository/blob/main/58593c48-6936-4def-825f-e8524f2f249b.jpg)
