@@ -10,7 +10,7 @@
    
 ## IDENTIY CONSTRAINTS
  
-  1. The bot size and weight should be within dimensions 20cm x 10.5 x 6cm and approx 3KG respectively .
+  1. The bot size and weight should be within dimensions 20cm x 10.5cm x 6cm and approx 3KG respectively .
   2. The bot should draw 1 pattern per minute
   3. The bot budget should be within 2500 RS.
   4. The bot can run on adopter 
@@ -24,4 +24,4 @@
 
 # PROBLEM DEFINITION 
 
- To design a semi-automatic pattern drawing bot, which is able to draw pattern per minute on plain surface , it should be light weight and user friendly as it compact in dimensions . Cost of the machine should not exceed 2500 Rs.The weight of the bot should be within 3KG and with dimensions 20cm x 10.5 x 6cm.The machine should hold paper and suppose to draw on it.
+ To design a semi-automatic pattern drawing bot, which is able to draw pattern per minute on plain surface , it should be light weight and user friendly as it compact in dimensions . Cost of the machine should not exceed 2500 Rs.The weight of the bot should be within 3KG and with dimensions 20cm x 10.5cm x 6cm.The machine should hold paper and suppose to draw on it.
