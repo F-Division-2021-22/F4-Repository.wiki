@@ -8,7 +8,7 @@
   4. The Bot should draw on plain surface .
     
    
-## IDENTIFYING CONSTRAINTS
+## IDENTFY CONSTRAINTS
  
   1. The bot size and weight should be within dimensions 20cm x 10.5cm x 6cm and approx 3KG respectively .
   2. The bot should draw 1 pattern per minute
